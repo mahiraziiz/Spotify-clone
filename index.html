@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Your favourite music is here</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="topnav">
+      <div class="nav-left">
+        <div class="brand">
+          <img src="logo.png" alt="Spotify" /> <span>Spotify</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="search">
+          <input
+            type="search"
+            placeholder="Search songs, artists..."
+            aria-label="Search"
+          />
+          <i class="fas fa-search"></i>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="songList">
+        <h1>Best of NCS - No Copyright Sounds</h1>
+
+        <div class="songItemContainer">
+          <!-- repeated song items: keep ids and classes used by script.js -->
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="0" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="1" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="2" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="3" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="4" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="5" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="6" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="7" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="8" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="songItem">
+            <img src="bg.jpg" alt="album art" />
+            <div class="songMeta">
+              <span class="songName">Let Me Love You</span>
+              <span class="artist">NCS • Chill</span>
+            </div>
+            <div class="playBlock">
+              <span class="timestamp">05:34</span>
+              <button class="iconBtn">
+                <i id="9" class="far songItemPlay fa-play-circle"></i>
+              </button>
+            </div>
+          </div>
+          <!-- ...existing code... -->
+        </div>
+      </section>
+
+      <aside class="songBanner">
+        <div class="nowCard">
+          <img src="bg.jpg" alt="Now Playing" class="bannerArt" />
+          <div class="nowInfo">
+            <h2 id="bannerTitle">Warriyo - Mortals</h2>
+            <p id="bannerArtist">NCS Release • Electronic</p>
+            <div class="miniControls">
+              <button id="previous" class="ctrl">
+                <i class="fas fa-step-backward"></i>
+              </button>
+              <button id="masterPlay" class="ctrl">
+                <i class="far fa-play-circle"></i>
+              </button>
+              <button id="next" class="ctrl">
+                <i class="fas fa-step-forward"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <div class="bottom">
+      <input
+        type="range"
+        name="range"
+        id="myProgressBar"
+        min="0"
+        value="0"
+        max="100"
+      />
+      <div class="bottomBar">
+        <div class="songInfo">
+          <img src="playing.gif" width="42" alt="" id="gif" />
+          <div class="songText">
+            <span id="masterSongName">Warriyo - Mortals [NCS Release]</span>
+            <small id="masterArtist">NCS • Electronic</small>
+          </div>
+        </div>
+
+        <div class="icons">
+          <button id="previous" class="playerBtn">
+            <i class="fas fa-step-backward"></i>
+          </button>
+          <button id="masterPlay" class="playerBtn">
+            <i class="far fa-play-circle"></i>
+          </button>
+          <button id="next" class="playerBtn">
+            <i class="fas fa-step-forward"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://kit.fontawesome.com/26504e4a1f.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
